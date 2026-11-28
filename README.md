@@ -13,7 +13,7 @@ Case acadêmico que conecta estratégia de negócios, identidade verbal e inteli
 🔗 **[Acessar a demonstração](https://thora-taranis-black.vercel.app/)**  
 📄 **[Consultar o relatório do projeto](https://docs.google.com/document/d/1GnzVb76NM6nQHpcYHlYsfXT2NlYy0EaBM_ipUGGE9hw/edit)**
 
-## English overview
+## English Overview
 
 THORA is an academic case on AI-assisted marketing content for the fictional company Taranis Black. The web demo shows prepared examples for LinkedIn, Instagram, and email to illustrate brand voice and human editorial review.
 
