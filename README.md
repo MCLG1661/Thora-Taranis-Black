@@ -1,10 +1,10 @@
 # THORA — Uma voz. Múltiplos canais.
 
-[![Demo online](https://img.shields.io/badge/Demo-online-B2ED84?style=for-the-badge&logo=vercel&logoColor=black)](https://thora-taranis-black.vercel.app/)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![ONE G11](https://img.shields.io/badge/ONE_G11-AI_for_Business-6F3D85?style=for-the-badge)
+[![Demo online](docs/badges/badge-cdbf347b2f303deff309.svg)](https://thora-taranis-black.vercel.app/)
+![React](docs/badges/badge-6f44ca9b166b3bd20841.svg)
+![Vite](docs/badges/badge-25be94af0dca275d1322.svg)
+![JavaScript](docs/badges/badge-f374a07cd7593fb1efac.svg)
+![ONE G11](docs/badges/badge-60fc2b5fe725659c78dc.svg)
 
 **Assistente de IA para Marketing e Conteúdo da Taranis Black.**
 
